@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription | Congo Code Formation</title>
+  <meta name="description" content="Inscrivez-vous à une formation du Congo Code Formation à Brazzaville.">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/png" href="../images/logo.png">
+</head>
+<body>
+  <header>
+    <img class="logo-img" src="../images/logo.png" alt="Logo du Congo Code Formation">
+    <p class="logo">Congo Code Formation</p>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="formations.html">Formations</a></li>
+        <li><a href="formateurs.html">Formateurs</a></li>
+        <li><a href="inscription.html" class="actif" aria-current="page">S'inscrire</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Formulaire d'inscription</h1>
+    <p>Remplissez ce formulaire pour réserver votre place.</p>
+
+    <form action="merci.html" method="get">
+      <p>
+        <label for="nom">Nom complet</label><br>
+        <input type="text" id="nom" name="nom" autocomplete="name" placeholder="Ex : Jean Moukoko" minlength="3" required>
+      </p>
+      <p>
+        <label for="email">Adresse e-mail</label><br>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </p>
+      <p>
+        <label for="date-debut">Date de début souhaitée :</label><br>
+        <input type="date" id="date-debut" name="date-debut" required>
+      </p>  
+      <p>
+        <label for="telephone">Téléphone</label><br>
+        <input type="tel" id="telephone" name="telephone" autocomplete="tel" placeholder="06 123 45 67" pattern="[0-9 ]{9,12}" title="Numéro congolais, chiffres et espaces uniquement" required>
+      </p>
+      <p>
+        <label for="formation">Formation choisie</label><br>
+        <select id="formation" name="formation" required>
+          <option value="">-- Choisissez --</option>
+          <option value="word">Word et PowerPoint</option>
+          <option value="excel">Excel</option>
+          <option value="html-css">HTML et CSS</option>
+          <option value="javascript">JavaScript débutant</option>
+          <option value="reseau">Réseau et maintenance</option>
+        </select>
+      </p>
+      <fieldset>
+  <legend>Votre niveau</legend>
+  <p>
+    <input type="radio" id="debutant" name="niveau" value="debutant" required>
+    <label for="debutant">Débutant</label>
+  </p>
+  <p>
+    <input type="radio" id="intermediaire" name="niveau" value="intermediaire">
+    <label for="intermediaire">Intermédiaire</label>
+  </p>
+  <p>
+    <input type="radio" id="avance" name="niveau" value="avance">
+    <label for="avance">Avancé</label>
+  </p>
+</fieldset>
+
+<fieldset>
+  <legend>Options souhaitées</legend>
+  <p>
+    <input type="checkbox" id="certificat" name="options" value="certificat">
+    <label for="certificat">Certificat de fin de formation</label>
+  </p>
+  <p>
+    <input type="checkbox" id="support" name="options" value="support">
+    <label for="support">Support de cours imprimé</label>
+  </p>
+  <p>
+    <input type="checkbox" id="stage" name="options" value="stage">
+    <label for="stage">Aide pour trouver un stage</label>
+  </p>
+</fieldset>
+      <p>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="4"></textarea>
+      </p>
+      <p>
+        <button class="bouton" type="submit">Envoyer l'inscription</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>Congo Code Formation, Brazzaville</p>
+    <p>Contact : 06 000 00 00</p>
+    <p>Écrivez-nous : <a href="mailto:contact@congocode.cg">contact@congocode.cg</a></p>
+  </footer>
+</body>
+</html>
